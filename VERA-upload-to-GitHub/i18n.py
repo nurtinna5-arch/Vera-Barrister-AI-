@@ -1,0 +1,66 @@
+"""UI strings in English and Bangla (UTF-8)."""
+from __future__ import annotations
+
+STRINGS = {
+    "nav_home": ("Home", "হোম"),
+    "nav_ask": ("Submit a Case", "কেস জমা দিন"),
+    "nav_chat": ("Talk to VERA", "VERA-র সাথে কথা বলুন"),
+    "nav_services": ("Justice Services", "ন্যায়বিচার সেবা"),
+    "nav_review": ("Human Review Network", "মানব পর্যালোচনা নেটওয়ার্ক"),
+    "nav_authorities": ("Authority Directory", "কর্তৃপক্ষের তালিকা"),
+    "nav_departments": ("Legal Departments", "আইনি বিভাগসমূহ"),
+    "nav_cases": ("My Cases", "আমার কেস"),
+    "nav_help": ("Find Legal Help", "আইনি সহায়তা খুঁজুন"),
+    "nav_free": ("Free Services", "বিনামূল্যের সেবা"),
+    "nav_pro": ("Professional Services", "পেশাদার সেবা"),
+    "nav_barristers": ("VERA for Barristers", "ব্যারিস্টারদের জন্য VERA"),
+    "nav_dashboard": ("Justice Research Dashboard", "ন্যায়বিচার গবেষণা ড্যাশবোর্ড"),
+    "nav_privacy": ("Privacy and Settings", "গোপনীয়তা ও সেটিংস"),
+    "language": ("Language / ভাষা", "Language / ভাষা"),
+    "country": ("Country whose law applies", "যে দেশের আইন প্রযোজ্য"),
+    "jurisdiction": ("Jurisdiction", "এখতিয়ার"),
+    "select_country": ("-- Select a country --", "-- দেশ নির্বাচন করুন --"),
+    "demo_banner": ("Local MVP in demo mode. Do not enter real personal, medical, legal or financial information.",
+                    "এটি ডেমো মোডে চলা লোকাল MVP। প্রকৃত ব্যক্তিগত, চিকিৎসা, আইনি বা আর্থিক তথ্য দেবেন না।"),
+    "not_advice": ("VERA gives general legal information, not legal advice. It does not replace a qualified lawyer or emergency services.",
+                   "VERA সাধারণ আইনি তথ্য দেয়, আইনি পরামর্শ নয়। এটি যোগ্য আইনজীবী বা জরুরি সেবার বিকল্প নয়।"),
+    "describe": ("Describe your situation in your own words", "নিজের ভাষায় আপনার পরিস্থিতি লিখুন"),
+    "describe_help": ("Do not include names, phone numbers, addresses or ID numbers.",
+                      "নাম, ফোন নম্বর, ঠিকানা বা পরিচয়পত্র নম্বর লিখবেন না।"),
+    "analyse": ("Analyse with VERA", "VERA দিয়ে বিশ্লেষণ করুন"),
+    "detected_dept": ("Likely legal department", "সম্ভাব্য আইনি বিভাগ"),
+    "change_dept": ("Change department if this is not right", "সঠিক না হলে বিভাগ পরিবর্তন করুন"),
+    "followup": ("Follow-up questions (optional - answer what you are comfortable with)",
+                 "অতিরিক্ত প্রশ্ন (ঐচ্ছিক - যতটুকু স্বাচ্ছন্দ্য বোধ করেন উত্তর দিন)"),
+    "have_docs": ("Which of these do you already have?", "এগুলোর মধ্যে কোনগুলো আপনার কাছে আছে?"),
+    "generate": ("Generate initial assessment", "প্রাথমিক মূল্যায়ন তৈরি করুন"),
+    "assessment": ("Initial assessment", "প্রাথমিক মূল্যায়ন"),
+    "summary": ("Case summary", "কেস সারসংক্ষেপ"),
+    "general_info": ("General legal information", "সাধারণ আইনি তথ্য"),
+    "steps": ("Practical steps", "করণীয় পদক্ষেপ"),
+    "limits": ("Important limits", "গুরুত্বপূর্ণ সীমাবদ্ধতা"),
+    "missing_docs": ("Documents you may still need", "যে নথিগুলো এখনও প্রয়োজন হতে পারে"),
+    "pathways": ("Official complaint and help pathways", "সরকারি অভিযোগ ও সহায়তার পথ"),
+    "pro_review": ("Professional review", "পেশাদার পর্যালোচনা"),
+    "save_case": ("Save this case", "এই কেস সংরক্ষণ করুন"),
+    "consent": ("I consent to VERA storing this case description and assessment in the local database on this device. I can delete it at any time.",
+                "আমি এই ডিভাইসের লোকাল ডাটাবেসে কেসের বিবরণ ও মূল্যায়ন সংরক্ষণে সম্মতি দিচ্ছি। আমি যেকোনো সময় এটি মুছে ফেলতে পারব।"),
+    "research_consent": ("Optional: allow an anonymised version (no description) to be used for justice research.",
+                         "ঐচ্ছিক: গবেষণার জন্য বেনামী সংস্করণ (বিবরণ ছাড়া) ব্যবহারের অনুমতি দিন।"),
+    "saved": ("Case saved. Your reference is", "কেস সংরক্ষিত হয়েছে। আপনার রেফারেন্স"),
+    "consent_needed": ("Please tick the consent box to save.", "সংরক্ষণ করতে সম্মতির বক্সে টিক দিন।"),
+    "documents": ("Document assistant (drafts)", "নথি সহকারী (খসড়া)"),
+    "no_cases": ("You have no saved cases in this session.", "এই সেশনে আপনার কোনো সংরক্ষিত কেস নেই।"),
+    "delete": ("Delete", "মুছুন"),
+    "urgent_title": ("Urgent safety guidance", "জরুরি নিরাপত্তা নির্দেশনা"),
+    "free_label": ("FREE", "বিনামূল্যে"),
+    "paid_label": ("PAID - delivered by a qualified professional", "পেইড - যোগ্য পেশাদার দ্বারা প্রদত্ত"),
+    "no_verified_listing": ("No verified listing is currently available.", "এই মুহূর্তে কোনো যাচাইকৃত তালিকা নেই।"),
+}
+
+
+def t(key: str, lang: str = "en") -> str:
+    pair = STRINGS.get(key)
+    if not pair:
+        return key
+    return pair[1] if lang == "bn" else pair[0]

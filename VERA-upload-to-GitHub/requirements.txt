@@ -1,0 +1,4 @@
+# Only third-party packages VERA imports (everything else is the Python standard library).
+# Versions are the ones the test suite was run against.
+streamlit==1.50.0
+pandas==2.3.3
